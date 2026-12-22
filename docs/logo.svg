@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Wisp">
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#35d0c0"/><stop offset=".55" stop-color="#8f7bff"/><stop offset="1" stop-color="#ff7ad9"/></linearGradient></defs>
+<rect width="256" height="256" rx="58" fill="#12142a"/>
+<path d="M128,26 C150,70 200,96 200,150 C200,192 168,222 128,222 C88,222 56,192 56,150 C56,120 72,100 90,82 C92,104 100,116 112,120 C104,86 110,54 128,26 Z" fill="url(#g)"/>
+<ellipse cx="106" cy="160" rx="9" ry="15" fill="#12142a"/><ellipse cx="150" cy="160" rx="9" ry="15" fill="#12142a"/>
+<circle cx="203" cy="66" r="9" fill="#ffd76a"/><circle cx="55" cy="66" r="6" fill="#c8fff6"/>
+</svg>

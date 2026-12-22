@@ -1,0 +1,23 @@
+# Files Wisp writes while it runs
+/state/
+/settings.json
+/today.json
+*.wisp-backup-*
+
+# Logs, snapshots and temporary files
+*.log
+/logs/
+/snap*.png
+*.tmp
+*.bak
+
+# Local settings and secrets
+.env
+.env.*
+.claude/
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
